@@ -3,7 +3,8 @@ Welcome to the D_2105 wiki!
 # HABIFY について
 〜オンリーワンな Happy Birthday to You をお届けします〜
 
-"HAppy BArthday For Your ..." 略してHABIFY.
+"HAppy BIrthday For Your ..." 略してHABIFY.
+"..."には, アナタが誕生日を祝いたい相手を当てはめてみてください.
 
 * コロナ禍で弱まってしまった友人や家族とのつながりを再び深めたい
 * 年に一度の誕生日に新しい祝い方を提案したい
