@@ -21,10 +21,16 @@ Welcome to the D_2105 wiki!
 4. 再生・ダウンロード・Twitterでのシェアなどお好みで相手にお祝いを伝える
 
 # ローカルで動かす時
-Dockerがあれば実行はできますが, 結構大変です.
-MongoDB Cloud, IBM Watson API, gooラボ, Twitter などのAPIキーを発行して環境変数に設定する必要があるので, オススメしません.
-試したい場合は, 下のテンプレートにしたがって各種APIキーなどを記載した.envファイルを作って/docker/に配置してください.
-```
+必要なもの
+* Docker
+* MongoDB Cloud API
+* IBM Watson API
+* gooラボ API
+* Twitter API
+* googleアカウント
+
+手元で試したい場合は, 下のテンプレートにしたがって各種APIキーなどを記載した.envファイルを作って/docker/に配置してください.
+```.env
 WL_key=    IBM Watson Language Translator API key
 WL_url=    IBM Watson Language Translator url
 WN_key=    IBM Watson Natural Language Understanding API key
