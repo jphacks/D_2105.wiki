@@ -25,21 +25,21 @@ Dockerがあれば実行はできますが, 結構大変です.
 MongoDB Cloud, IBM Watson API, gooラボ, Twitter などのAPIキーを発行して環境変数に設定する必要があるので, オススメしません.
 試したい場合は, 下のテンプレートにしたがって各種APIキーなどを記載した.envファイルを作って/docker/に配置してください.
 ```
-WL_key=
-WL_url=
-WN_key=
-WN_url=
-G_id=
-T_key=
-T_keys=
-T_token=
-T_tokens=
-APP_SECRET_KEY=
-DB_user=
-DB_pass=
-DB_name=
-from_address=
-password=
-email_server=
-email_port=
+WL_key=    IBM Watson Language Translator API key
+WL_url=    IBM Watson Language Translator url
+WN_key=    IBM Watson Natural Language Understanding API key
+WN_url=    IBM Watson Natural Language Understanding url
+G_id=      gooラボ id
+T_key=     Twitter API consumer key
+T_keys=    Twitter API consumer secret
+T_token=   Twitter API access token
+T_tokens=  Twitter API access token secret
+APP_SECRET_KEY=   Flask app secret key
+DB_user=   MongoDB Cloud username
+DB_pass=   MongoDB Cloud password
+DB_name=   MongoDB Cloud database name
+from_address=  gmail(完成時メール送信用)
+password=      gmail password
+email_server=  mail server address
+email_port=    mail server port
 ```
