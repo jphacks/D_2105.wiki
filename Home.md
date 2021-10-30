@@ -19,3 +19,27 @@ Welcome to the D_2105 wiki!
 2. 自分のメールアドレスと相手のTwitterのIDを入力して「作る」ボタンを押す
 3. 完成すると届くメールのURLを開く
 4. 再生・ダウンロード・Twitterでのシェアなどお好みで相手にお祝いを伝える
+
+# ローカルで動かす時
+Dockerがあれば実行はできますが, 結構大変です.
+MongoDB Cloud, IBM Watson API, gooラボ, Twitter などのAPIキーを発行して環境変数に設定する必要があるので, オススメしません.
+試したい場合は, 下のテンプレートにしたがって各種APIキーなどを記載した.envファイルを作って/docker/に配置してください.
+```
+WL_key=
+WL_url=
+WN_key=
+WN_url=
+G_id=
+T_key=
+T_keys=
+T_token=
+T_tokens=
+APP_SECRET_KEY=
+DB_user=
+DB_pass=
+DB_name=
+from_address=
+password=
+email_server=
+email_port=
+```
